@@ -9,9 +9,11 @@ Ik heb de URL op de website van PageSpeed Insights ingevoerd en kreeg er het vol
 * _Largest Contentful Paint (LCP)_
 
 **Wat is het?**
+
 Largest Contentful Paint
 
 **Wat meet het?**
+
 LCP raporteerd de rendertijd van het grootste item binnen de viewport. Een goede tijd is binnen 2,5 seconde, en langer dan 4 seconde is heel erg slecht.
 
 **Hoe kunnen we het verbeteren?**
