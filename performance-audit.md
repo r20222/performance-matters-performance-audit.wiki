@@ -14,7 +14,9 @@ Largest Contentful Paint
 LCP raporteerd de rendertijd van het grootste item binnen de viewport. Een goede tijd is binnen 2,5 seconde, en langer dan 4 seconde is heel erg slecht.
 
 **Hoe kunnen we het verbeteren?**
+
 ![image](https://user-images.githubusercontent.com/101579892/232777483-93a1a0fd-68b2-400e-8bd5-9b1b6688ce49.png)
+
 De pagina van codepen krijgt helaas een slechte score omdat de rendertijd hier 4,5 seconde is.
 
 * De rendertijd kan verbeterd worden door de afbeeldingen een juiste grootte te geven.
