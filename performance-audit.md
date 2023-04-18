@@ -7,6 +7,7 @@ Ik heb de URL op de website van PageSpeed Insights ingevoerd en kreeg er het vol
 ### Metrics analyse
 
 * _Largest Contentful Paint (LCP)_
+
 **Wat is het?**
 Largest Contentful Paint
 
@@ -27,6 +28,7 @@ De pagina van codepen krijgt helaas een slechte score omdat de rendertijd hier 4
 * Lever afbeeldingen in moderne indelingen
 
 * _Cumulative Layout Shift (CLS)_
+
 **Wat is het?**
 
 **Wat meet het?**
@@ -35,6 +37,7 @@ De pagina van codepen krijgt helaas een slechte score omdat de rendertijd hier 4
 
 
 * _First Contentful Paint (FCP)_
+
 **Wat is het?**
 
 **Wat meet het?**
@@ -43,6 +46,7 @@ De pagina van codepen krijgt helaas een slechte score omdat de rendertijd hier 4
 
 
 * _Speed Index (SI)_
+
 **Wat is het?**
 
 **Wat meet het?**
@@ -51,6 +55,7 @@ De pagina van codepen krijgt helaas een slechte score omdat de rendertijd hier 4
 
 
 * _Total Blocking Time (TBT)_
+
 **Wat is het?**
 
 **Wat meet het?**
