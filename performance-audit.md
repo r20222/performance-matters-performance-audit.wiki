@@ -26,12 +26,12 @@ LCP raporteerd de rendertijd van het grootste item binnen de viewport. Een goede
 
 De pagina van codepen krijgt helaas een slechte score omdat de rendertijd hier 4,5 seconde is.
 
-* De rendertijd kan verbeterd worden door de afbeeldingen een juiste grootte te geven.
 * Haal ongebruikte JS weg en stel het laden van scripts uit tot wanneer ze nodig zijn.
 * Verwijder bronnen die weergave blokkeren
 * Eerste reactietijd van de server verkorten
 * Beperk of haal niet gebruikte CSS weg
-* Lever afbeeldingen in moderne indelingen
+
+
 
 _Cumulative Layout Shift (CLS)_
 
@@ -52,23 +52,42 @@ We kunnen het verbeteren door:
 * Geef images altijd een width en height.
 * Geef advertenties, embeds en iframes ook altijd een width en height.
 * Zorg ervoor dat er al tekst zichtbaar is ook als het lettertype nog geladen word. gebruik `font-display: swap;`.
-* Verkort de JS uitvoer tijd.
+
 
 
 _First Contentful Paint (FCP)_
 
 **Wat is het?**
 
+First Contentful Paint
+
 **Wat meet het?**
+
+Dit meet hoe lang het duurt voordat het eerste item op de pagina geladen wordt zodat de gebruiker weet dat er geladen wordt en dat het bijvoorbeeld niet is vastgelopen.
+
+In deze afbeelding hieronder is te zien dat de FCP in het 2e frame begint, hier is als eerste iets geladen.
+
+![image](https://user-images.githubusercontent.com/101579892/233392091-5f25f6f0-4f08-4129-8634-7e7cf374fc87.png)
+
 
 **Hoe kunnen we het verbeteren?**
 
 ![image](https://user-images.githubusercontent.com/101579892/233333649-8c2a43ab-ea5b-4012-99fa-3126f7408324.png)
 
+* verwijder bronnen die de weergave blokkeren.
+* Eerste reactietijd van server verkorten
+* Beperk niet gebruikte CSS.
+
+
 
 _Speed Index (SI)_
 
 **Wat is het?**
+
+Speed Index
+
+![image](https://user-images.githubusercontent.com/101579892/233393750-87d5b50c-a94c-4344-ad2f-7f43254f5792.png)
+
 
 **Wat meet het?**
 
@@ -79,6 +98,16 @@ _Total Blocking Time (TBT)_
 
 **Wat is het?**
 
+Total Blocking Time
+
 **Wat meet het?**
 
+Het meet de laadreactie van een website. Het meet hoe niet interactief het is voordat het interactief word.
+
 **Hoe kunnen we het verbeteren?**
+
+Ik heb dit direct overgenomen uit de test, want ik snap het nog niet goed:
+
+* primaire threadbewerkingen minimaliseren
+* Verkort de JS uitvoeringstijd
+* lange taken in primaire thread vermijden
