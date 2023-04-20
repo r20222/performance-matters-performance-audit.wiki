@@ -4,6 +4,10 @@ Ik heb ervoor gekozen om een performance audit te doen op de website van Codepen
 
 Ik heb de URL op de website van PageSpeed Insights ingevoerd en kreeg er het volgende resultaat uit: [Analyse](https://pagespeed.web.dev/analysis/https-codepen-io/5k9i1wngvi?form_factor=mobile).
 
+![image](https://user-images.githubusercontent.com/101579892/233337708-f8a0a6b5-2e40-49b8-98e2-5ce16a40e980.png)
+
+
+
 ### Metrics analyse
 
 * _Largest Contentful Paint (LCP)_
@@ -18,7 +22,7 @@ LCP raporteerd de rendertijd van het grootste item binnen de viewport. Een goede
 
 **Hoe kunnen we het verbeteren?**
 
-![image](https://user-images.githubusercontent.com/101579892/232777483-93a1a0fd-68b2-400e-8bd5-9b1b6688ce49.png)
+![image](https://user-images.githubusercontent.com/101579892/233333549-1e72ca2c-7bca-4a12-bada-c60d423676c5.png)
 
 De pagina van codepen krijgt helaas een slechte score omdat de rendertijd hier 4,5 seconde is.
 
@@ -33,9 +37,22 @@ De pagina van codepen krijgt helaas een slechte score omdat de rendertijd hier 4
 
 **Wat is het?**
 
+Cumulative Layout Shift
+
 **Wat meet het?**
 
+Deze meet visuele stabiliteit. Bijvoorbeeld of items op de pagina ineens verspringen. Dit kan heel frustrerend zijn, je klikt op een knop, maar omdat het ineens verspringt klik je op een andere knop waar je niet op wilde drukken.
+
 **Hoe kunnen we het verbeteren?**
+
+![image](https://user-images.githubusercontent.com/101579892/233333445-071c327d-c687-4e23-990d-2e8575b911d1.png)
+
+We kunnen het verbeteren door:
+
+* Geef images altijd een width en height.
+* Geef advertenties, embeds en iframes ook altijd een width en height.
+* Zorg ervoor dat er al tekst zichtbaar is ook als het lettertype nog geladen word. gebruik `font-display: swap;`.
+* Verkort de JS uitvoer tijd.
 
 
 * _First Contentful Paint (FCP)_
@@ -45,6 +62,8 @@ De pagina van codepen krijgt helaas een slechte score omdat de rendertijd hier 4
 **Wat meet het?**
 
 **Hoe kunnen we het verbeteren?**
+
+![image](https://user-images.githubusercontent.com/101579892/233333649-8c2a43ab-ea5b-4012-99fa-3126f7408324.png)
 
 
 * _Speed Index (SI)_
