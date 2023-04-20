@@ -1,4 +1,4 @@
-## Analyseren
+# Analyseren
 
 Ik heb ervoor gekozen om een performance audit te doen op de website van Codepen: [Codepen](https://codepen.io/).
 
@@ -8,9 +8,9 @@ Ik heb de URL op de website van PageSpeed Insights ingevoerd en kreeg er het vol
 
 
 
-### Metrics analyse
+## Metrics analyse
 
-_Largest Contentful Paint (LCP)_
+### _Largest Contentful Paint (LCP)_
 
 **Wat is het?**
 
@@ -33,7 +33,7 @@ De pagina van codepen krijgt helaas een slechte score omdat de rendertijd hier 4
 
 
 
-_Cumulative Layout Shift (CLS)_
+### _Cumulative Layout Shift (CLS)_
 
 **Wat is het?**
 
@@ -55,7 +55,7 @@ We kunnen het verbeteren door:
 
 
 
-_First Contentful Paint (FCP)_
+### _First Contentful Paint (FCP)_
 
 **Wat is het?**
 
@@ -80,7 +80,7 @@ In deze afbeelding hieronder is te zien dat de FCP in het 2e frame begint, hier 
 
 
 
-_Speed Index (SI)_
+### _Speed Index (SI)_
 
 **Wat is het?**
 
@@ -94,7 +94,7 @@ Speed Index
 **Hoe kunnen we het verbeteren?**
 
 
-_Total Blocking Time (TBT)_
+### _Total Blocking Time (TBT)_
 
 **Wat is het?**
 
