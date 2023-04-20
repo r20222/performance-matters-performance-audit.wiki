@@ -111,3 +111,7 @@ Ik heb dit direct overgenomen uit de test, want ik snap het nog niet goed:
 * primaire threadbewerkingen minimaliseren
 * Verkort de JS uitvoeringstijd
 * lange taken in primaire thread vermijden
+
+## Opportunities & diagnostics
+
+![image](https://user-images.githubusercontent.com/101579892/233405363-2bb85a1e-a88f-4684-9e38-79ce128fa526.png)
