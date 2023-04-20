@@ -10,7 +10,7 @@ Ik heb de URL op de website van PageSpeed Insights ingevoerd en kreeg er het vol
 
 ### Metrics analyse
 
-* _Largest Contentful Paint (LCP)_
+_Largest Contentful Paint (LCP)_
 
 **Wat is het?**
 
@@ -33,7 +33,7 @@ De pagina van codepen krijgt helaas een slechte score omdat de rendertijd hier 4
 * Beperk of haal niet gebruikte CSS weg
 * Lever afbeeldingen in moderne indelingen
 
-* _Cumulative Layout Shift (CLS)_
+_Cumulative Layout Shift (CLS)_
 
 **Wat is het?**
 
@@ -55,7 +55,7 @@ We kunnen het verbeteren door:
 * Verkort de JS uitvoer tijd.
 
 
-* _First Contentful Paint (FCP)_
+_First Contentful Paint (FCP)_
 
 **Wat is het?**
 
@@ -66,7 +66,7 @@ We kunnen het verbeteren door:
 ![image](https://user-images.githubusercontent.com/101579892/233333649-8c2a43ab-ea5b-4012-99fa-3126f7408324.png)
 
 
-* _Speed Index (SI)_
+_Speed Index (SI)_
 
 **Wat is het?**
 
@@ -75,7 +75,7 @@ We kunnen het verbeteren door:
 **Hoe kunnen we het verbeteren?**
 
 
-* _Total Blocking Time (TBT)_
+_Total Blocking Time (TBT)_
 
 **Wat is het?**
 
