@@ -95,6 +95,7 @@ De speed index meet de totale tijd die nodig is om een webpagina te laden. Light
 
 **Hoe kunnen we het verbeteren?**
 
+Deze metric verbeter je automatisch ook als je een van de andere metrics verbeterd.
 
 ### _Total Blocking Time (TBT)_
 
