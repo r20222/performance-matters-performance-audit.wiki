@@ -91,6 +91,8 @@ Speed Index
 
 **Wat meet het?**
 
+De speed index meet de totale tijd die nodig is om een webpagina te laden. Lighthouse doet dit in seconden.
+
 **Hoe kunnen we het verbeteren?**
 
 
